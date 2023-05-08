@@ -13,5 +13,14 @@ https://github.com/breakintoprogram/agon-vdp
 https://github.com/S0urceror/AgonElectronHAL
 looks useful and interesting but uses VisualStudio which is an adventure in its own right
 
+## A Standalone ZDI Debugger
 
-## anything else
+A small Arduino Uno project from a few years ago that implements a text-based ZDI debugger.
+http://hsl.wz.cz/zdi.htm
+
+Connects to the debug interface with 4 wires (GND, ZDA, ZCL, RST)
+
+I've built this and uploaded to the Uno and it works.
+```
+avrdude -F -V -c arduino -p atmega328p -P /dev/ttyACM0 -b 115200 -U flash:w:ZDI.hex
+```
