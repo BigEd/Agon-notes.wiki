@@ -20,7 +20,9 @@ http://hsl.wz.cz/zdi.htm
 
 Connects to the debug interface with 4 wires (GND, ZDA, ZCL, RST)
 
-I've built this and uploaded to the Uno and it works.
+I've built this and uploaded to the Uno and it works with the Agon Light.
+
+This is the command I used to program the .hex file into the Arduino.
 ```
 avrdude -F -V -c arduino -p atmega328p -P /dev/ttyACM0 -b 115200 -U flash:w:ZDI.hex
 ```
