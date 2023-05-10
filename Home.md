@@ -9,6 +9,7 @@ Ours were shipped with version 1.02 of the MOS and the VDP firmware. We upgraded
 
 ## ez80 related
 
+https://github.com/envenomator/agon-hexload utility to load intel format hex to the ez80, either over the ez80's serial or the VDP.  (Patched VDP required, and provided, with a friendly command line update recipe)
 
 ## VDP (ESP32) related
 
