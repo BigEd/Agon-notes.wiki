@@ -2,6 +2,11 @@ Welcome to the Agon-notes wiki!
 
 Everything in one page for now, until we figure out what we've got...
 
+## Agon generally
+Ours were shipped with version 1.02 of the MOS and the VDP firmware. We upgraded to 1.03 (which also needs a new Basic, still 3.00 but *version returns 1.04)
+
+
+
 ## ez80 related
 
 
@@ -11,7 +16,7 @@ Official AGON QUARK Firmware: ESP32 VDP
 https://github.com/breakintoprogram/agon-vdp
 
 https://github.com/S0urceror/AgonElectronHAL
-looks useful and interesting but uses VisualStudio which is an adventure in its own right
+looks useful and interesting but uses VisualStudio which is an adventure in its own right. Nonetheless Dave got it built and installed. It has dependencies - an older pre-1.03 MOS.
 
 ## A Standalone ZDI Debugger
 
