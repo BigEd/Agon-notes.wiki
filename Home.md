@@ -32,3 +32,5 @@ This is the command I used to program the .hex file into the Arduino.
 ```
 avrdude -F -V -c arduino -p atmega328p -P /dev/ttyACM0 -b 115200 -U flash:w:ZDI.hex
 ```
+
+<img width="683" alt="image" src="https://github.com/user-attachments/assets/1d780dea-0700-4460-8079-6aa2dc6d9c5b" />
